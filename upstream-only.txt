@@ -1,0 +1,6 @@
+This file exists only on the upstream repository's main branch.
+
+It was committed after yuhara-4113-ai/issue-conductor-fork-e2e was forked, so a
+fork's copy of main does not contain it. A Goal Launcher worktree that contains
+this file proves the Run took its base branch from the upstream and not from the
+fork (IssueConductor Issue #279).
